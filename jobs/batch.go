@@ -25,7 +25,7 @@ import (
 	"time"
 
 	"github.com/nathanlaceyraft/madmin-go/v3/xtime"
-	miniogo "github.com/minio/minio-go/v7"
+	miniogo "github.com/nathanlaceyraft/minio-go/v7"
 )
 
 // BatchJobRequest to start batch job
