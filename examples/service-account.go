@@ -29,7 +29,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/minio/madmin-go/v3"
+	"github.com/nathanlaceyraft/madmin-go/v3"
 )
 
 func main() {

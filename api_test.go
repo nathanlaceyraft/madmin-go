@@ -23,7 +23,7 @@ package madmin_test
 import (
 	"testing"
 
-	"github.com/minio/madmin-go/v3"
+	"github.com/nathanlaceyraft/madmin-go/v3"
 )
 
 func TestMinioAdminClient(t *testing.T) {
